@@ -1,0 +1,13 @@
+.DS_Store
+node_modules/
+vendor/
+.lando.local.yml
+.lando/logs/
+lando.log
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/debug.log
+wp-content/ai1wm-backups/
+wp-config.php
+.env
